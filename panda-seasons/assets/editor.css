@@ -553,3 +553,9 @@ body.panda-seasons-canvas-dialog-open{overflow:hidden}
  :is(.panda-seasons-canvas-modal,.panda-seasons-canvas-layer-shell,.panda-seasons-free-canvas-modal) :is(.contactpanda-unified-color-preview,.contactpanda-unified-color-theme){width:28px!important;min-width:0!important;max-width:28px!important;padding:0!important;box-sizing:border-box}
  :is(.panda-seasons-canvas-modal,.panda-seasons-canvas-layer-shell,.panda-seasons-free-canvas-modal) .contactpanda-unified-color-text{font-size:11px!important;width:100%!important;min-width:0!important;padding-inline:4px!important;box-sizing:border-box}
 }
+
+/* Popup settings: color row, frame/padding row, responsive widths row. */
+.panda-seasons-popup-settings .panda-seasons-popup-settings__grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.panda-seasons-popup-settings .panda-seasons-popup-settings__grid input{width:100%;min-width:0}
+.panda-seasons-popup-settings .panda-seasons-popup-settings__save{margin-top:20px!important}
+@media(max-width:600px){.panda-seasons-popup-settings .panda-seasons-popup-settings__grid{grid-template-columns:1fr!important}}

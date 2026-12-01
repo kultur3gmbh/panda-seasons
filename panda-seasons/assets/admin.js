@@ -36,10 +36,10 @@
 	var downloadPicker = null, syncingDownloadPicker = false;
 	var syncingDoorImagePicker = false;
 	function calendarStatus(message, state) {
-		var status = document.querySelector('[data-calendar-save-state]');
-		if (!status) return;
-		status.textContent = message || '';
-		status.dataset.state = state || '';
+		document.querySelectorAll('[data-calendar-save-state]').forEach(function (status) {
+			status.textContent = message || '';
+			status.dataset.state = state || '';
+		});
 	}
 	function markCalendarDirty() {
 		calendarDirty = true;
@@ -1667,7 +1667,7 @@
 			toggle.addEventListener('change',function(){box.hidden=!toggle.checked;});
 		});
 		var download=modal.querySelector('[data-door-asset="download"]');var title=document.createElement('strong'),note=document.createElement('p');title.textContent=modal.dataset.downloadLabel;note.textContent=modal.dataset.downloadHint;note.className='description';download.prepend(title,note);
-		var status=document.querySelector('[data-calendar-save-state]'),save=document.querySelector('[data-save-calendar]');if(status&&save){save.parentElement.after(status);status.setAttribute('role','status');}
+		var status=document.querySelector('[data-calendar-save-state-global]'),save=document.querySelector('[data-save-calendar]');if(status&&save){save.parentElement.after(status);status.setAttribute('role','status');}
 		modal.addEventListener('change',function(){refreshCanvasFields(false);});
 	}
 	function refreshCanvasFields(syncDate) {
@@ -1686,7 +1686,7 @@
 		if (!calendarForm || calendarSaving) return;
 		prepareCalendarState();
 		calendarSaving = true;
-		document.querySelector('[data-save-calendar]').disabled = true;
+		document.querySelectorAll('[data-save-calendar]').forEach(function (button) { button.disabled = true; });
 		calendarStatus(adminText('savingCalendar', 'Saving calendar…'), 'saving');
 		var data = new FormData(calendarForm);
 		data.set('action', 'panda_seasons_save_calendar');
@@ -1706,7 +1706,7 @@
 				calendarDirty = true;
 				calendarStatus(error && error.message ? error.message : adminText('calendarSaveFailed', 'The calendar could not be saved. Please try again.'), 'error');
 			})
-			.finally(function () { calendarSaving = false; document.querySelector('[data-save-calendar]').disabled = false; });
+			.finally(function () { calendarSaving = false; document.querySelectorAll('[data-save-calendar]').forEach(function (button) { button.disabled = false; }); });
 	}
 	if (calendarForm) {
 		calendarForm.addEventListener('input', function (event) { if (!event.target.closest('#submitdiv')) markCalendarDirty(); });

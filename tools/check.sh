@@ -19,6 +19,7 @@ for translation_file in \
   test -f "$translation_file"
 done
 if command -v php >/dev/null 2>&1; then
+	php "$repo_dir/tests/popup-widths.php"
 	find "$plugin_dir" -name '*.php' -print0 | xargs -0 -n1 php -l >/dev/null
 fi
 python3 "$repo_dir/tools/check_php_structure.py" "$plugin_dir"

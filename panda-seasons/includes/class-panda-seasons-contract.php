@@ -12,12 +12,31 @@ final class Panda_Seasons_Contract {
 	const DATA_VERSION     = 2;
 	const TEMPLATE_VERSION = 2;
 
+	/** A single width field accepts px, %, or bare pixels; reject arbitrary CSS. */
+	public static function popup_width( $value, $fallback = '720px' ) {
+		if ( ! is_scalar( $value ) || ! preg_match( '/^([0-9]+(?:[.,][0-9]+)?)\s*(px|%)?$/i', trim( (string) $value ), $match ) ) return $fallback;
+		$number = round( (float) str_replace( ',', '.', $match[1] ), 2 );
+		$unit = isset( $match[2] ) && '%' === $match[2] ? '%' : 'px';
+		if ( $number <= 0 || $number > ( '%' === $unit ? 100 : 10000 ) ) return $fallback;
+		return rtrim( rtrim( number_format( $number, 2, '.', '' ), '0' ), '.' ) . $unit;
+	}
+
+	public static function popup_widths( $id ) {
+		$legacy = absint( get_post_meta( $id, '_ps_popup_width', true ) ) ?: 720;
+		$desktop = self::popup_width( get_post_meta( $id, '_ps_popup_width_desktop', true ), $legacy . 'px' );
+		return array(
+			'desktop' => $desktop,
+			'tablet' => self::popup_width( get_post_meta( $id, '_ps_popup_width_tablet', true ), $desktop ),
+			'mobile' => self::popup_width( get_post_meta( $id, '_ps_popup_width_mobile', true ), $desktop ),
+		);
+	}
+
 	public static function calendar_meta() {
 		return array(
 			'cover_desktop', 'cover_mobile', 'cover_desktop_background', 'cover_mobile_background',
 			'aspect_ratio', 'mobile_aspect_ratio', 'open_effect', 'effect_speed', 'design_layers',
 			'popup_background', 'popup_text_color', 'popup_border_color', 'popup_border_width',
-			'popup_radius', 'popup_padding', 'popup_width', 'default_closed_background',
+			'popup_radius', 'popup_padding', 'popup_width', 'popup_width_desktop', 'popup_width_tablet', 'popup_width_mobile', 'default_closed_background',
 			'default_open_background', 'default_closed_image_overlay', 'default_open_image_overlay',
 			'default_closed_text_color', 'default_open_text_color', 'default_closed_border_color',
 			'default_open_border_color', 'default_closed_border_width', 'default_open_border_width',

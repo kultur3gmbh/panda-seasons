@@ -2278,3 +2278,18 @@ msgstr ""
 
 msgid "File types supported by WordPress"
 msgstr ""
+
+msgid "Maximum width – Desktop"
+msgstr ""
+
+msgid "Maximum width – Tablet"
+msgstr ""
+
+msgid "Maximum width – Mobile"
+msgstr ""
+
+msgid "Enter px or % (for example 700px or 90%). Numbers without a unit use pixels. Tablet: 601–1024px; mobile: up to 600px. Percentages refer to the screen width."
+msgstr ""
+
+msgid "Enter a valid popup width in px or % (maximum 100%)."
+msgstr ""

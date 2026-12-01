@@ -19,7 +19,7 @@ cat > "$manifest" <<EOF
   "slug": "panda-seasons",
   "version": "$version",
   "requires": "6.4",
-  "tested": "7.1.3",
+  "tested": "7.1.4",
   "requires_php": "7.4",
   "url": "https://github.com/kultur3gmbh/panda-seasons/releases/tag/v$version",
   "download_url": "https://github.com/kultur3gmbh/panda-seasons/releases/download/v$version/panda-seasons-$version.zip",
