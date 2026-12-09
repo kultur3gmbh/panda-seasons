@@ -4,7 +4,7 @@ Tags: advent calendar, seasonal calendar, christmas calendar, calendar
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,6 +57,9 @@ Yes. Deactivate Panda Seasons Lite, install and activate Panda Seasons Full. Exi
 They remain stored. Panda Seasons Lite does not display or overwrite advanced media, shop, quiz, CTA, email or design-layer fields.
 
 == Changelog ==
+
+= 1.1.1 =
+* Find the calendar block under Panda Calendar in the WordPress editor.
 
 = 1.1.0 =
 * Prepare the revised WordPress.org submission under the Panda Seasons Lite name.

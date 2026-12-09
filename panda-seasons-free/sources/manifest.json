@@ -17,15 +17,15 @@
     {
       "runtime": "assets/block.js",
       "readable": "sources/block.js",
-      "runtime_sha256": "486283bb656a50dfc4746b1e0541cfc76f02268ef7fcb97814ce86d25cd0f36f",
-      "readable_sha256": "099d15cfc3b999e4ffafa84c78785d5d61368b5e70f2efc4d9384c0133899884",
+      "runtime_sha256": "92a1b6bb89dd27358896e7dee6012106cfc933642b96bb566f8275496a8a5cc2",
+      "readable_sha256": "4800e12c8065c7353f6985489e0498092b6dcef58da8477452e80f2319547ccd",
       "syntax_tree_matches": true
     },
     {
       "runtime": "assets/contactpanda-admin-ui.js",
       "readable": "sources/contactpanda-admin-ui.js",
-      "runtime_sha256": "1e6511e4ef808a194383a0fa92ada90c73e00ce3022c4ebad1acbd79ba8e08eb",
-      "readable_sha256": "ac13c5487bd60ba7fe786fa1897cbafe31590bb1b34a67d2607f1c717dede8f1",
+      "runtime_sha256": "5c02c1e0f48cff229399458f74c48b33ff3024727a5a23e3f7a60235977e021b",
+      "readable_sha256": "d27ff208a24c065e61f6ff8f026c021e3508799ba9807eb48f3280417746c124",
       "syntax_tree_matches": true
     },
     {

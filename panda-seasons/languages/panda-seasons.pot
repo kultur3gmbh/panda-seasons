@@ -2293,3 +2293,18 @@ msgstr ""
 
 msgid "Enter a valid popup width in px or % (maximum 100%)."
 msgstr ""
+
+msgid "Name the calendar and calendar signup elements consistently across page builders."
+msgstr ""
+
+msgid "Panda Calendar"
+msgstr ""
+
+msgid "Panda Calendar Signup"
+msgstr ""
+
+msgid "New in this version"
+msgstr ""
+
+msgid "View changelog"
+msgstr ""

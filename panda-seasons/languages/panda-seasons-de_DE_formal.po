@@ -2698,3 +2698,18 @@ msgstr "px oder % eingeben (zum Beispiel 700px oder 90%). Zahlen ohne Einheit ge
 
 msgid "Enter a valid popup width in px or % (maximum 100%)."
 msgstr "Bitte eine gültige Pop-up-Breite in px oder % eingeben (höchstens 100%)."
+
+msgid "Name the calendar and calendar signup elements consistently across page builders."
+msgstr "Die Elemente Panda Kalender und Panda Kalender-Anmeldung heißen in Website-Buildern einheitlich."
+
+msgid "Panda Calendar"
+msgstr "Panda Kalender"
+
+msgid "Panda Calendar Signup"
+msgstr "Panda Kalender-Anmeldung"
+
+msgid "New in this version"
+msgstr "Neu in dieser Version"
+
+msgid "View changelog"
+msgstr "Zum Changelog"

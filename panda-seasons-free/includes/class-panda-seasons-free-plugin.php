@@ -130,6 +130,7 @@ final class Panda_Seasons_Free_Plugin {
 				<div><h1><?php esc_html_e( 'Panda Seasons Lite', 'panda-seasons-free' ); ?></h1><p><?php esc_html_e( 'Create simple seasonal calendars with responsive doors and scheduled text content.', 'panda-seasons-free' ); ?></p><a class="button button-primary" href="<?php echo esc_url( admin_url( 'post-new.php?post_type=' . self::CALENDAR_POST_TYPE ) ); ?>"><?php esc_html_e( 'Create calendar', 'panda-seasons-free' ); ?></a></div>
 				<div class="panda-seasons-free-dashboard__hero-calendar" aria-hidden="true"><span>24</span><span>7</span><span>18</span><span>3</span><span>12</span><span>21</span></div>
 			</section>
+			<?php echo '<section class="panda-seasons-free-dashboard__section"><h2>' . esc_html__( 'New in this version', 'panda-seasons-free' ) . ' ' . esc_html( PANDA_SEASONS_FREE_VERSION ) . '</h2><ul class="ul-disc"><li>' . esc_html__( 'Find the calendar block under Panda Calendar in the WordPress editor.', 'panda-seasons-free' ) . '</li></ul><p><a href="' . esc_url( 'https://pandacosmo.com/panda-seasons-lite-changelog/#version-' . PANDA_SEASONS_FREE_VERSION ) . '">' . esc_html__( 'View changelog', 'panda-seasons-free' ) . '</a></p></section>'; ?>
 			<section class="panda-seasons-free-dashboard__section">
 				<h2><?php esc_html_e( 'Your calendars', 'panda-seasons-free' ); ?></h2>
 				<?php if ( ! $calendars ) : ?><div class="panda-seasons-free-dashboard__empty"><p><?php esc_html_e( 'No calendar has been created yet.', 'panda-seasons-free' ); ?></p></div><?php else : ?>
@@ -857,7 +858,7 @@ final class Panda_Seasons_Free_Plugin {
 		if ( is_admin() ) {
 			foreach ( get_posts( array( 'post_type' => self::CALENDAR_POST_TYPE, 'post_status' => array( 'publish', 'draft' ), 'posts_per_page' => 200, 'no_found_rows' => true, 'orderby' => 'title', 'order' => 'ASC' ) ) as $calendar ) $choices[] = array( 'label' => $calendar->post_title, 'value' => (int) $calendar->ID );
 		}
-		wp_localize_script( 'panda-seasons-free-block', 'pandaSeasonsFreeBlock', array( 'calendars' => $choices, 'selectCalendar' => __( 'Select calendar', 'panda-seasons-free' ), 'showTitle' => __( 'Show title', 'panda-seasons-free' ) ) );
+		wp_localize_script( 'panda-seasons-free-block', 'pandaSeasonsFreeBlock', array( 'calendars' => $choices, 'title' => __( 'Panda Calendar', 'panda-seasons-free' ), 'selectCalendar' => __( 'Select calendar', 'panda-seasons-free' ), 'showTitle' => __( 'Show title', 'panda-seasons-free' ) ) );
 		register_block_type(
 			'panda-seasons/calendar',
 			array(

@@ -613,3 +613,15 @@ msgstr ""
 #: panda-seasons-free.php:58
 msgid "Panda Seasons Lite is inactive while the Panda Seasons Full edition is active. Your calendars use the same saved data."
 msgstr ""
+
+msgid "Find the calendar block under Panda Calendar in the WordPress editor."
+msgstr ""
+
+msgid "Panda Calendar"
+msgstr ""
+
+msgid "New in this version"
+msgstr ""
+
+msgid "View changelog"
+msgstr ""

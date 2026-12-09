@@ -2,7 +2,7 @@
 	'use strict';
 	var el = element.createElement;
 	blocks.registerBlockType('panda-seasons/calendar', {
-		title: 'Panda Seasons Lite',
+		title: ((window.pandaSeasonsFreeBlock || {}).title || 'Panda Calendar'),
 		icon: 'calendar-alt',
 		category: 'widgets',
 		attributes: {
@@ -21,7 +21,7 @@
 					{},
 					el(
 						components.PanelBody,
-						{ title: 'Panda Seasons Lite', initialOpen: true },
+						{ title: ((window.pandaSeasonsFreeBlock || {}).title || 'Panda Calendar'), initialOpen: true },
 						el(components.SelectControl, {
 							label: pandaSeasonsFreeBlock.selectCalendar,
 							value: props.attributes.id,
@@ -43,7 +43,7 @@
 					? el(serverSideRender, { block: 'panda-seasons/calendar', attributes: props.attributes })
 					: el(
 							components.Placeholder,
-							{ icon: 'calendar-alt', label: 'Panda Seasons Lite' },
+							{ icon: 'calendar-alt', label: ((window.pandaSeasonsFreeBlock || {}).title || 'Panda Calendar') },
 							el(components.SelectControl, {
 								value: 0,
 								options: options,

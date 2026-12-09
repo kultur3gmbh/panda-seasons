@@ -658,3 +658,15 @@ msgstr "Größe (px)"
 
 msgid "Width (px)"
 msgstr "Breite (px)"
+
+msgid "Find the calendar block under Panda Calendar in the WordPress editor."
+msgstr "Der Kalenderblock ist im WordPress-Editor unter Panda Kalender zu finden."
+
+msgid "Panda Calendar"
+msgstr "Panda Kalender"
+
+msgid "New in this version"
+msgstr "Neu in dieser Version"
+
+msgid "View changelog"
+msgstr "Zum Changelog"

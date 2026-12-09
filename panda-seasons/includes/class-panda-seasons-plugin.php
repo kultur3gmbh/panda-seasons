@@ -251,6 +251,7 @@ final class Panda_Seasons_Plugin {
 				<img src="<?php echo esc_url( PANDA_SEASONS_URL . 'assets/images/panda-seasons-dashboard.png' ); ?>" alt="<?php esc_attr_e( 'Panda Seasons Full calendar illustration', 'panda-seasons' ); ?>">
 			</section>
 
+			<?php echo '<section class="panda-seasons-dashboard__section"><h2>' . esc_html__( 'New in this version', 'panda-seasons' ) . ' ' . esc_html( PANDA_SEASONS_VERSION ) . '</h2><ul class="ul-disc"><li>' . esc_html__( 'Name the calendar and calendar signup elements consistently across page builders.', 'panda-seasons' ) . '</li></ul><p><a href="' . esc_url( 'https://pandacosmo.com/panda-seasons-full-changelog/#version-' . PANDA_SEASONS_VERSION ) . '">' . esc_html__( 'View changelog', 'panda-seasons' ) . '</a></p></section>'; ?>
 			<section class="panda-seasons-dashboard__section">
 				<div class="panda-seasons-dashboard__section-heading"><div><h2><?php esc_html_e( 'Your calendars', 'panda-seasons' ); ?></h2><p><?php esc_html_e( 'Door clicks, active email subscriptions and generated leads are counted separately for each calendar.', 'panda-seasons' ); ?></p></div></div>
 				<?php if ( ! $calendars ) : ?>
