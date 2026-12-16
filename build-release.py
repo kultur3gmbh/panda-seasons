@@ -2,7 +2,7 @@ from pathlib import Path
 import hashlib, json, os, re, zipfile
 releases = {'v0.9.18': ('panda-seasons', 'panda-seasons-full-0.9.18.zip', {'panda-seasons-0.9.18.zip': 'c57e4b6478b689e9808ed9b8dea588636e3755182551a1ea610ba8c71a344150', 'panda-seasons-update.json': '059200c71dd83f572f4000d610775ac3000b65de20bdb44af5cedd10cd90b6f0', 'panda-seasons-full-0.9.18.zip': 'c57e4b6478b689e9808ed9b8dea588636e3755182551a1ea610ba8c71a344150'}), 'free-v1.1.2': ('panda-seasons-free', 'panda-seasons-lite-1.1.2.zip', {'panda-seasons-free-1.1.2-wordpress-org.zip': 'de5ff8c0ba5722354b8b3838daf4069c31be0734fb685859d2f6dcf5d65b1690', 'panda-seasons-free-update.json': '6d04953c6055d7f5f37cc35af5092fea1292c5bf01d57a81c964adf19d9aa574', 'panda-seasons-lite-1.1.2.zip': 'eca0b2ccb30883a9ccd030098a024592ef574155c846187f8a676b1ae2bf62d3', 'panda-seasons-free-1.1.2.zip': 'eca0b2ccb30883a9ccd030098a024592ef574155c846187f8a676b1ae2bf62d3', 'panda-seasons-lite-1.1.2-wordpress-org.zip': 'de5ff8c0ba5722354b8b3838daf4069c31be0734fb685859d2f6dcf5d65b1690'})}
 slug, filename, hashes = releases[os.environ['GITHUB_REF_NAME']]
-out = Path('dist')
+out = Path('verified-packages')
 out.mkdir(exist_ok=True)
 for name, digest in hashes.items():
     path = out / name
