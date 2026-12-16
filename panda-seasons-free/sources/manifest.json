@@ -48,6 +48,13 @@
       "runtime_sha256": "619d50b14f98fa90e1b62c9e6d6d3025be2a43fa18f8afdbef99e27e59751955",
       "readable_sha256": "8f76e77b188aefafc2da04c81402155976f9893aeb9ea6659bac1b652b2f75f4",
       "syntax_tree_matches": true
+    },
+    {
+      "runtime": "assets/panda-rich-text.js",
+      "readable": "sources/panda-rich-text.js",
+      "runtime_sha256": "c94a4810693b6c9c90605bea1c72b8761408e86a04f3bc93691303a63f1b710d",
+      "readable_sha256": "ebec8ce7d2ca066e899d1066ded6386efbf77bc1eccb25ef2947985dc2ab6fcb",
+      "syntax_tree_matches": true
     }
   ]
 }

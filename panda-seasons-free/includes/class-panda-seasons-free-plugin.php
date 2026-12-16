@@ -130,7 +130,7 @@ final class Panda_Seasons_Free_Plugin {
 				<div><h1><?php esc_html_e( 'Panda Seasons Lite', 'panda-seasons-free' ); ?></h1><p><?php esc_html_e( 'Create simple seasonal calendars with responsive doors and scheduled text content.', 'panda-seasons-free' ); ?></p><a class="button button-primary" href="<?php echo esc_url( admin_url( 'post-new.php?post_type=' . self::CALENDAR_POST_TYPE ) ); ?>"><?php esc_html_e( 'Create calendar', 'panda-seasons-free' ); ?></a></div>
 				<div class="panda-seasons-free-dashboard__hero-calendar" aria-hidden="true"><span>24</span><span>7</span><span>18</span><span>3</span><span>12</span><span>21</span></div>
 			</section>
-			<?php echo '<section class="panda-seasons-free-dashboard__section"><h2>' . esc_html__( 'New in this version', 'panda-seasons-free' ) . ' ' . esc_html( PANDA_SEASONS_FREE_VERSION ) . '</h2><ul class="ul-disc"><li>' . esc_html__( 'Find the calendar block under Panda Calendar in the WordPress editor.', 'panda-seasons-free' ) . '</li></ul><p><a href="' . esc_url( 'https://pandacosmo.com/panda-seasons-lite-changelog/#version-' . PANDA_SEASONS_FREE_VERSION ) . '">' . esc_html__( 'View changelog', 'panda-seasons-free' ) . '</a></p></section>'; ?>
+			<?php echo '<section class="panda-seasons-free-dashboard__section"><h2>' . esc_html__( 'New in this version', 'panda-seasons-free' ) . ' ' . esc_html( PANDA_SEASONS_FREE_VERSION ) . '</h2><ul class="ul-disc"><li>' . esc_html__( 'Calendar text editors protect dynamic placeholders and offer font sizes and colors.', 'panda-seasons-free' ) . '</li></ul><p><a href="' . esc_url( 'https://pandacosmo.com/panda-seasons-lite-changelog/#version-' . PANDA_SEASONS_FREE_VERSION ) . '">' . esc_html__( 'View changelog', 'panda-seasons-free' ) . '</a></p></section>'; ?>
 			<section class="panda-seasons-free-dashboard__section">
 				<h2><?php esc_html_e( 'Your calendars', 'panda-seasons-free' ); ?></h2>
 				<?php if ( ! $calendars ) : ?><div class="panda-seasons-free-dashboard__empty"><p><?php esc_html_e( 'No calendar has been created yet.', 'panda-seasons-free' ); ?></p></div><?php else : ?>
@@ -275,6 +275,7 @@ final class Panda_Seasons_Free_Plugin {
 		}
 		$dependencies[] = 'contactpanda-admin-ui';
 		wp_enqueue_script( 'panda-canvas-editor', PANDA_SEASONS_FREE_URL . 'assets/panda-canvas-editor.js', array(), PANDA_SEASONS_FREE_VERSION, true );
+		wp_enqueue_script( 'panda-rich-text', PANDA_SEASONS_FREE_URL . 'assets/panda-rich-text.js', array( 'jquery' ), PANDA_SEASONS_FREE_VERSION, true );
 		wp_enqueue_script( 'panda-seasons-free-admin', PANDA_SEASONS_FREE_URL . 'assets/admin.js', $dependencies, PANDA_SEASONS_FREE_VERSION . '-' . filemtime( PANDA_SEASONS_FREE_PATH . 'assets/admin.js' ), true );
 		wp_localize_script(
 			'panda-seasons-free-admin',

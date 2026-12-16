@@ -1,0 +1,8 @@
+{
+  "slug": "panda-seasons",
+  "version": "0.9.18",
+  "requires": "6.4",
+  "requires_php": "7.4",
+  "tested": "7.1",
+  "sha256": "c57e4b6478b689e9808ed9b8dea588636e3755182551a1ea610ba8c71a344150"
+}

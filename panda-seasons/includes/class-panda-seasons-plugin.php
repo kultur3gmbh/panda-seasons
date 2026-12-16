@@ -251,7 +251,7 @@ final class Panda_Seasons_Plugin {
 				<img src="<?php echo esc_url( PANDA_SEASONS_URL . 'assets/images/panda-seasons-dashboard.png' ); ?>" alt="<?php esc_attr_e( 'Panda Seasons Full calendar illustration', 'panda-seasons' ); ?>">
 			</section>
 
-			<?php echo '<section class="panda-seasons-dashboard__section"><h2>' . esc_html__( 'New in this version', 'panda-seasons' ) . ' ' . esc_html( PANDA_SEASONS_VERSION ) . '</h2><ul class="ul-disc"><li>' . esc_html__( 'Name the calendar and calendar signup elements consistently across page builders.', 'panda-seasons' ) . '</li></ul><p><a href="' . esc_url( 'https://pandacosmo.com/panda-seasons-full-changelog/#version-' . PANDA_SEASONS_VERSION ) . '">' . esc_html__( 'View changelog', 'panda-seasons' ) . '</a></p></section>'; ?>
+			<?php echo '<section class="panda-seasons-dashboard__section"><h2>' . esc_html__( 'New in this version', 'panda-seasons' ) . ' ' . esc_html( PANDA_SEASONS_VERSION ) . '</h2><ul class="ul-disc"><li>' . esc_html__( 'Calendar text editors protect dynamic placeholders and offer font sizes and colors.', 'panda-seasons' ) . '</li></ul><p><a href="' . esc_url( 'https://pandacosmo.com/panda-seasons-full-changelog/#version-' . PANDA_SEASONS_VERSION ) . '">' . esc_html__( 'View changelog', 'panda-seasons' ) . '</a></p></section>'; ?>
 			<section class="panda-seasons-dashboard__section">
 				<div class="panda-seasons-dashboard__section-heading"><div><h2><?php esc_html_e( 'Your calendars', 'panda-seasons' ); ?></h2><p><?php esc_html_e( 'Door clicks, active email subscriptions and generated leads are counted separately for each calendar.', 'panda-seasons' ); ?></p></div></div>
 				<?php if ( ! $calendars ) : ?>
@@ -2085,6 +2085,7 @@ final class Panda_Seasons_Plugin {
 			$admin_dependencies[] = 'panda-seasons-action-buttons';
 		}
 		wp_enqueue_script( 'panda-canvas-editor', PANDA_SEASONS_URL . 'assets/panda-canvas-editor.js', array(), PANDA_SEASONS_VERSION, true );
+		wp_enqueue_script( 'panda-rich-text', PANDA_SEASONS_URL . 'assets/panda-rich-text.js', array( 'jquery' ), PANDA_SEASONS_VERSION, true );
 		wp_enqueue_script( 'panda-seasons-admin', PANDA_SEASONS_URL . 'assets/admin.js', $admin_dependencies, PANDA_SEASONS_VERSION . '-' . filemtime( PANDA_SEASONS_PATH . 'assets/admin.js' ), true );
 		wp_enqueue_script( 'panda-seasons-review', PANDA_SEASONS_URL . 'assets/review.js', array( 'panda-seasons-admin' ), PANDA_SEASONS_VERSION . '-' . filemtime( PANDA_SEASONS_PATH . 'assets/review.js' ), true );
 		wp_localize_script( 'panda-seasons-review', 'pandaSeasonsReview', array( 'url' => admin_url( 'admin-ajax.php' ), 'settingsUrl' => admin_url( 'admin.php?page=panda-seasons-settings' ), 'nonce' => wp_create_nonce( 'panda_seasons_review' ) ) );
