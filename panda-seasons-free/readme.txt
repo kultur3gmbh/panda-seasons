@@ -4,7 +4,7 @@ Tags: advent calendar, seasonal calendar, christmas calendar, calendar
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,6 +57,9 @@ Yes. Deactivate Panda Seasons Lite, install and activate Panda Seasons Full. Exi
 They remain stored. Panda Seasons Lite does not display or overwrite advanced media, shop, quiz, CTA, email or design-layer fields.
 
 == Changelog ==
+
+= 1.1.3 – 2026-12-17 =
+* Kalendertexte mit kompakter Werkzeugleiste, HTML-Ansicht, individueller Textformatierung und geschützten Platzhaltern bearbeiten.
 
 = 1.1.2 – 2026-12-16 =
 * Calendar text editors protect dynamic placeholders and offer font sizes and colors.

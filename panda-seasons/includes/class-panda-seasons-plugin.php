@@ -2086,6 +2086,14 @@ final class Panda_Seasons_Plugin {
 		}
 		wp_enqueue_script( 'panda-canvas-editor', PANDA_SEASONS_URL . 'assets/panda-canvas-editor.js', array(), PANDA_SEASONS_VERSION, true );
 		wp_enqueue_script( 'panda-rich-text', PANDA_SEASONS_URL . 'assets/panda-rich-text.js', array( 'jquery' ), PANDA_SEASONS_VERSION, true );
+		if ( function_exists( 'wp_get_global_settings' ) ) {
+			$panda_fonts = wp_get_global_settings( array( 'typography', 'fontFamilies', 'theme' ) );
+			$panda_names = array();
+			foreach ( (array) $panda_fonts as $panda_font ) {
+				if ( ! empty( $panda_font['fontFamily'] ) ) $panda_names[] = trim( explode( ',', $panda_font['fontFamily'] )[0], " \"'" );
+			}
+			wp_add_inline_script( 'panda-rich-text', 'window.PandaEditorFonts=' . wp_json_encode( $panda_names, JSON_HEX_TAG | JSON_HEX_AMP ) . ';', 'before' );
+		}
 		wp_enqueue_script( 'panda-seasons-admin', PANDA_SEASONS_URL . 'assets/admin.js', $admin_dependencies, PANDA_SEASONS_VERSION . '-' . filemtime( PANDA_SEASONS_PATH . 'assets/admin.js' ), true );
 		wp_enqueue_script( 'panda-seasons-review', PANDA_SEASONS_URL . 'assets/review.js', array( 'panda-seasons-admin' ), PANDA_SEASONS_VERSION . '-' . filemtime( PANDA_SEASONS_PATH . 'assets/review.js' ), true );
 		wp_localize_script( 'panda-seasons-review', 'pandaSeasonsReview', array( 'url' => admin_url( 'admin-ajax.php' ), 'settingsUrl' => admin_url( 'admin.php?page=panda-seasons-settings' ), 'nonce' => wp_create_nonce( 'panda_seasons_review' ) ) );

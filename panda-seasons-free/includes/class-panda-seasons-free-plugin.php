@@ -276,6 +276,14 @@ final class Panda_Seasons_Free_Plugin {
 		$dependencies[] = 'contactpanda-admin-ui';
 		wp_enqueue_script( 'panda-canvas-editor', PANDA_SEASONS_FREE_URL . 'assets/panda-canvas-editor.js', array(), PANDA_SEASONS_FREE_VERSION, true );
 		wp_enqueue_script( 'panda-rich-text', PANDA_SEASONS_FREE_URL . 'assets/panda-rich-text.js', array( 'jquery' ), PANDA_SEASONS_FREE_VERSION, true );
+		if ( function_exists( 'wp_get_global_settings' ) ) {
+			$panda_fonts = wp_get_global_settings( array( 'typography', 'fontFamilies', 'theme' ) );
+			$panda_names = array();
+			foreach ( (array) $panda_fonts as $panda_font ) {
+				if ( ! empty( $panda_font['fontFamily'] ) ) $panda_names[] = trim( explode( ',', $panda_font['fontFamily'] )[0], " \"'" );
+			}
+			wp_add_inline_script( 'panda-rich-text', 'window.PandaEditorFonts=' . wp_json_encode( $panda_names, JSON_HEX_TAG | JSON_HEX_AMP ) . ';', 'before' );
+		}
 		wp_enqueue_script( 'panda-seasons-free-admin', PANDA_SEASONS_FREE_URL . 'assets/admin.js', $dependencies, PANDA_SEASONS_FREE_VERSION . '-' . filemtime( PANDA_SEASONS_FREE_PATH . 'assets/admin.js' ), true );
 		wp_localize_script(
 			'panda-seasons-free-admin',
