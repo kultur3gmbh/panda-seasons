@@ -1,7 +1,7 @@
 name: Build and verify release archives
 on:
   push:
-    branches: ["release/v0.9.19", "release/free-v1.1.3"]
+    branches: ["release/v0.9.20", "release/free-v1.1.4"]
 permissions:
   contents: write
 jobs:

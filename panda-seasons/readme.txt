@@ -3,7 +3,7 @@ Contributors: kultur3gmbh
 Tags: calendar, advent calendar, seasonal campaign, email calendar
 Requires at least: 6.4
 Requires PHP: 7.4
-Stable tag: 0.9.19
+Stable tag: 0.9.20
 License: GPLv2 or later
 
 Interactive seasonal calendars with freely positioned doors on responsive desktop and mobile images. Web calendars work independently; email delivery requires the free ContactPanda plugin.
@@ -15,6 +15,9 @@ Create multiple parallel calendars in a visual drag-and-drop composer, schedule 
 Use `[panda_seasons id="123"]` to display a published calendar. The optional attributes `show_title="no"`, `frame="yes"` and `shadow="yes"` control the presentation of each individual embed.
 
 == Changelog ==
+
+= 0.9.20 – 2026-12-19 =
+* Der Radiergummi entfernt fremde Formatierungen aus Kalendertexten. Absätze, Zeilenumbrüche und Platzhalter bleiben erhalten.
 
 = 0.9.19 – 2026-12-17 =
 * Kalendertexte, Ebenen und E-Mails mit kompakter Werkzeugleiste, HTML-Ansicht und geschützten Platzhaltern bearbeiten.

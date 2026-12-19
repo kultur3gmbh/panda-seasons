@@ -2308,3 +2308,6 @@ msgstr ""
 
 msgid "View changelog"
 msgstr ""
+
+msgid "The eraser clears pasted formatting from calendar text while preserving paragraphs, line breaks and placeholders."
+msgstr ""

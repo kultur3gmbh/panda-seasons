@@ -52,8 +52,8 @@
     {
       "runtime": "assets/panda-rich-text.js",
       "readable": "sources/panda-rich-text.js",
-      "runtime_sha256": "16706bbbebb576af57b980a6d84fda7c37b1fb3a8a88d902371f5df03b9cbc5d",
-      "readable_sha256": "16706bbbebb576af57b980a6d84fda7c37b1fb3a8a88d902371f5df03b9cbc5d",
+      "runtime_sha256": "037dfe6def1128852bb8caf2daad732a164a11db5c5744c1e3f95a2fbcb1f0d1",
+      "readable_sha256": "037dfe6def1128852bb8caf2daad732a164a11db5c5744c1e3f95a2fbcb1f0d1",
       "syntax_tree_matches": true
     }
   ]

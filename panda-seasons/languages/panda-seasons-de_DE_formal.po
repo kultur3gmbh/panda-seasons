@@ -2713,3 +2713,6 @@ msgstr "Neu in dieser Version"
 
 msgid "View changelog"
 msgstr "Zum Changelog"
+
+msgid "The eraser clears pasted formatting from calendar text while preserving paragraphs, line breaks and placeholders."
+msgstr "Der Radiergummi entfernt fremde Formatierungen aus Kalendertexten. Absätze, Zeilenumbrüche und Platzhalter bleiben erhalten."
